@@ -1,0 +1,5 @@
+.ReactModal__Body--open {
+    overflow: hidden;   /* disables background scroll */
+    position: fixed;    /* optional: prevents mobile scroll bounce */
+    width: 100%;        /* avoid layout shift */
+}

@@ -1,0 +1,5 @@
+
+{
+  "name": "Fleet Tracking Dashboard",
+  "description": "A real-time fleet tracking dashboard to monitor vehicle status, location, and statistics with live updates via WebSocket."
+}
